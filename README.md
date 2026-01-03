@@ -2,17 +2,23 @@
 
 This is my neovim configuration.
 
-**Install this config in your machine**
+### How to install this config in your machine
 
-1. first make sure to have a backup of your current neovim config
+1. First make sure to have a backup of your current neovim config
 ```bash
 mv ~/.config/nvim ~/.config/nvim.bak
 ```
 
-2. clone this config to your nvim config
+2. Clone this config to your nvim config (or fork the repo)
+```bash
+git clone https://github.com/haviwijayalath/nvim-configs.git ~/.config/nvim
+```
 
 
-3. make sure to remove the `.git` directory and maintain your own repo
+3. You can remove the `.git` directory and maintain your own
+```bash
+rm -rf .git
+```
 
 
 
@@ -22,6 +28,9 @@ PLUGINS:
 - rose-pine
 - telescope
 - treesitter
+and more ... I lost the count.
 
 
-Last update: 2026 Jan
+
+
+2026 Jan
