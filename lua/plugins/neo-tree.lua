@@ -7,6 +7,7 @@ return {
       "nvim-tree/nvim-web-devicons", -- optional, but recommended
     },
     lazy = false, -- neo-tree will lazily load itself
+    hide_dotfiles = false,
     config = function()
         vim.keymap.set('n', '<C-n>', ':Neotree filesystem reveal left<CR>', {})
         vim.keymap.set('n', '<C-m>', ':Neotree filesystem reveal float<CR>', {})
